@@ -9,6 +9,7 @@ Official hands-on Google Colab notebooks for weekly Study Labs at the **PyTorch 
 | Week | Session | Notebook | Launch |
 | :--- | :--- | :--- | :--- |
 | **Week 01** | Zero to First Tensor | [StudyLab01_Zero_to_First_Tensor.ipynb](month-01-break-the-black-box/StudyLab01_Zero_to_First_Tensor.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pytorch-futminna/study-labs/blob/main/month-01-break-the-black-box/StudyLab01_Zero_to_First_Tensor.ipynb) |
+| **Week 02** | How Neural Networks Actually Learn | [StudyLab02_How_Neural_Networks_Learn.ipynb](month-01-break-the-black-box/StudyLab02_How_Neural_Networks_Learn.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pytorch-futminna/study-labs/blob/main/month-01-break-the-black-box/StudyLab02_How_Neural_Networks_Learn.ipynb) |
 
 ---
 
